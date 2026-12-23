@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cascading Style Sheets</title>
+   <link id="mycss" rel="stylesheet" href="">
+</head>
+<body>
+ 
+<div class="wrapper">
+ 
+  <div id="top">
+    <h1>Welcome to My Homepage</h1>
+    <p>Use the menu to select different Stylesheets</p>
+  </div>
+ 
+  <div class="wrapper">
+ 
+    <div id="menubar">
+      <ul id="menulist">
+        <li class="menuitem" onclick="changeCSS('http://lrgs.ftsm.ukm.my/users/a210467/lab-3/style1.css'); return false;">Stylesheet 1</li>
+        <li class="menuitem" onclick="changeCSS('style2.css'); return false;">Stylesheet 2</li>
+        <li class="menuitem" onclick="changeCSS('style3.css'); return false;">Stylesheet 3</li>
+        <li class="menuitem" onclick="changeCSS(''); return false;">No Stylesheet</li>
+      </ul>
+    </div>
+ 
+    <div id="main">
+      <h1>Same Page Different Stylesheets</h1>
+      <p>
+        This is a demonstration of how different stylesheets can change the layout of your HTML page. You can change the layout of this page by selecting different stylesheets in the menu, or by selecting one of the following links:<br>
+        <a href="#" onclick="changeCSS('style1.css'); return false;">Stylesheet 1</a>,
+        <a href="#" onclick="changeCSS('style2.css'); return false;">Stylesheet 2</a>,
+        <a href="#" onclick="changeCSS('style3.css'); return false;">Stylesheet 3</a>
+      </p>
+      <h2>No Styles</h2>
+      <p>
+      This page uses DIV elements to group different sections of the HTML page. Click here to see how the page looks like with no stylesheet:<br><a href="#" onclick="changeCSS(''); return false;">No Stylesheet</a>.
+      </p>
+    </div>
+     
+    <div id="sidebar">
+      <h3>Side-Bar</h3>
+    <p>
+      Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.
+    </p>
+    </div>
+ 
+  </div> 
+ 
+  <div id="bottom">
+    <p>Copyright &copy; 2026 My Website. All rights reserved.</p>
+  </div>
+ 
+</div>
+ 
+</body>
+</html>
+ 
+<script>
+    function changeCSS(filename) {
+        document.getElementById("mycss").href = filename;
+    }
+</script>
